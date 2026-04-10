@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Profile Picture</title>
+</head>
+<body>
+    <main>
+        <div class="container">
+            <div class="Card">
+                <div class="picture_container"><img id="profileImage" src="profile.jpg" alt="Profile_Here"></div>
+                <div><input type="file" id="imageInput" accept="image/*"></div>
+                <div class="username"><label class="editForm">Username:</label><input id="username" readonly value="Lolwethu" type="text"></div>
+                <label class="editForm" class="bioTitle">Bio:</label><div contenteditable="false" class="bio">Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam quaerat consectetur distinctio culpa ipsa possimus, sapiente perferendis, vero alias doloribus voluptatem! Porro illum dolorem ut adipisci iste. Laudantium, amet ad?</div>
+                <div class="edit_button"><input id="editButton" type="button" value="Edit Profile"></div>
+            </div>
+        </div>
+    </main>
+</body>
+<script src="script.js"></script>
+</html>
